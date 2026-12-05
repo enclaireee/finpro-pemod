@@ -1,0 +1,4 @@
+model,akurasi,sd_akurasi,macro_f1,parameter,detik_per_epoch
+BPNN vektor,0.441,0.089,0.425,525061,0.816
+BPNN matriks,0.461,0.079,0.44,525061,0.029
+CNN,0.668,0.141,0.658,287973,2.475

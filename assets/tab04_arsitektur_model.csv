@@ -1,0 +1,4 @@
+model,input,struktur,update,optimizer,framework,parameter
+BPNN vektor,vektor 4096,4096 → 128 (sigmoid) → 5 (softmax),per 1 sampel,gradient descent,NumPy,525061
+BPNN matriks,vektor 4096,4096 → 128 (sigmoid) → 5 (softmax),per mini-batch 32,gradient descent,NumPy,525061
+CNN,citra 1×64×64,3 blok konvolusi (32/64/128) → GAP → dropout → 5,per mini-batch 64,AdamW + cosine,PyTorch,287973

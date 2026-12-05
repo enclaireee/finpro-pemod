@@ -1,0 +1,13 @@
+model,fold,lr,epoch,akurasi_val,akurasi_test
+BPNN vektor,1,0.01,1,0.505,0.325
+BPNN vektor,2,0.03,1,0.46,0.489
+BPNN vektor,3,0.01,30,0.469,0.53
+BPNN vektor,4,0.01,23,0.478,0.421
+BPNN matriks,1,0.3,9,0.506,0.346
+BPNN matriks,2,0.1,23,0.451,0.498
+BPNN matriks,3,0.1,5,0.452,0.524
+BPNN matriks,4,0.1,9,0.472,0.477
+CNN,1,0.001,29,0.602,0.545
+CNN,2,0.003,21,0.596,0.56
+CNN,3,0.003,18,0.561,0.726
+CNN,4,0.003,22,0.569,0.84

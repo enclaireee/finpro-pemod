@@ -1,0 +1,13 @@
+model,fold,akurasi,macro_f1
+BPNN vektor,1,0.325,0.302
+BPNN vektor,2,0.489,0.496
+BPNN vektor,3,0.53,0.514
+BPNN vektor,4,0.421,0.389
+BPNN matriks,1,0.346,0.338
+BPNN matriks,2,0.498,0.492
+BPNN matriks,3,0.524,0.506
+BPNN matriks,4,0.477,0.424
+CNN,1,0.545,0.559
+CNN,2,0.56,0.526
+CNN,3,0.726,0.705
+CNN,4,0.84,0.84

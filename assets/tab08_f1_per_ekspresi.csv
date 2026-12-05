@@ -1,0 +1,4 @@
+,netral,senang,sedih,marah,terkejut
+BPNN vektor,0.253,0.615,0.318,0.372,0.603
+BPNN matriks,0.277,0.648,0.284,0.388,0.641
+CNN,0.441,0.746,0.617,0.696,0.807
